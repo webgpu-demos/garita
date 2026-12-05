@@ -1,0 +1,51 @@
+{
+ "generatedAt": 1796469758319,
+ "fixtures": false,
+ "files": {
+  "nhc.json": {
+   "ok": true,
+   "fetchedAt": 1796469757873,
+   "lastOkAt": 1796469757873,
+   "source": "https://www.nhc.noaa.gov/CurrentStorms.json",
+   "upstreamBytes": 24,
+   "bytes": 109,
+   "ms": 156
+  },
+  "ndbc.json": {
+   "ok": true,
+   "fetchedAt": 1796469757882,
+   "lastOkAt": 1796469757882,
+   "source": "https://www.ndbc.noaa.gov/data/latest_obs/latest_obs.txt",
+   "upstreamBytes": 96866,
+   "bytes": 3706,
+   "ms": 134
+  },
+  "luma.json": {
+   "ok": true,
+   "fetchedAt": 1796469758281,
+   "lastOkAt": 1796469758281,
+   "source": "https://api.miluma.lumapr.com/miluma-outage-api/outage/regionsWithoutService",
+   "upstreamBytes": 2100,
+   "bytes": 2223,
+   "ms": 531
+  },
+  "adsb.json": {
+   "ok": true,
+   "fetchedAt": 1796469758319,
+   "lastOkAt": 1796469758319,
+   "source": "https://api.adsb.lol/v2/point/18.2/-66.4/160",
+   "upstreamBytes": 4794,
+   "bytes": 2000,
+   "ms": 569
+  },
+  "tsunami.json": {
+   "ok": true,
+   "fetchedAt": 1796469757958,
+   "lastOkAt": 1796469757958,
+   "source": "https://www.tsunami.gov/events/xml/PAAQAtom.xml",
+   "upstreamBytes": 1976,
+   "bytes": 898,
+   "ms": 208
+  }
+ }
+}
